@@ -1,0 +1,33 @@
+name: Campaign v58 Lean 4.36.0 and OP-20 Verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-campaign-v58:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify SHA-256 checksums
+        run: sha256sum --strict -c CHECKSUMS.sha256
+
+      - name: Install elan and Lean 4.36.0
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Run full OP-20 verification suite (static audit, 16 exact oracles, lake build, VerifyAxioms, leanchecker --fresh, tamper test)
+        run: python3 -I -B scripts/verify_v58.py

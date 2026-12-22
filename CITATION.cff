@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Erdos 142 Battlespace Campaign v58: Zero-Mathlib Lean 4.36.0 Formalization of Additive Combinatorics, Gowers Uniformity, Rankin Nested Spheres, and Finite Extremal Certificates"
+version: "1.0.0"
+date-released: 2026-12-22
+message: "Cite this software and monograph with its exact Git revision and version tag."
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+license: "Apache-2.0"
+repository-code: "https://github.com/0thernes/erdos-142-battlespace-campaign-v58"
+keywords:
+  - additive combinatorics
+  - Erdos 142
+  - Lean 4
+  - Gowers uniformity norms
+  - Meshulam theorem
+  - Rankin lower bound
+  - corners theorem
+  - Furstenberg-Sarkozy
