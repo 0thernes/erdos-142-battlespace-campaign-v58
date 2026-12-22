@@ -32,7 +32,7 @@ Campaign v58 pairs this formal core with three independently verified, zero-Math
 | :--- | :--- | :--- | :--- | :--- |
 | **`4a`** | Ternary Cap Set ($\mathbb{F}_3^n$) | **$z > 2.230432347$** (`+2.20 × 10⁻⁸` over `[Tir2026-4a-v2]`) | [`erdos142-capset-4a-lu-v2-record`](https://github.com/0thernes/erdos142-capset-4a-lu-v2-record) (`v2.0.0`) | Lu (2024), Tiruviluamala (2026) |
 | **`4b`** | Furstenberg–Sárközy ($r_{\mathrm{sq}}$) | **$\alpha \ge 0.7580765968129$** (`+8.58 × 10⁻⁹` over `[Tir2026-4b-v2]`) | [`erdos142-sarkozy-4b-record`](https://github.com/0thernes/erdos142-sarkozy-4b-record) (`v2.0.0`) | Ruzsa (1984), Lewko (2015), Tiruviluamala (2026) |
-| **`4c`** | 4-AP-Free Sets in $\mathbb{F}_5^n$ | **$c > 2.505331884734$** (`[Don2026-4c4]` live `#1*`) | [`erdos142-table4c-f5-4ap-record`](https://github.com/0thernes/erdos142-table4c-f5-4ap-record) | Edel (2004), Naslund, Chen, Tiruviluamala |
+| **`4c`** | Behrend 3-AP-Free Integer Constant ($C_{4c}$, lower is better) | **$c < 2.505331884734$** (`[Don2026-4c4]`; superseded by `v60`/`v61`/`v63`) | [`erdos142-table4c-f5-4ap-record`](https://github.com/0thernes/erdos142-table4c-f5-4ap-record) | Behrend (1946), Elkin (2011), Green–Wolf (2010), Lewis (2026) |
 
 ---
 
