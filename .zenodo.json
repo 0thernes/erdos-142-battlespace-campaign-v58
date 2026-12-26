@@ -1,0 +1,37 @@
+{
+  "title": "Machine-Checked Additive Combinatorics, Higher-Order Gowers Uniformity, All-k Rankin Nested Spheres, and Exact Finite Extremal Certificates in Zero-Mathlib Lean 4.36.0 (Campaign v58.0)",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-22",
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "description": "Zero-Mathlib Lean 4.36.0 sovereign formalization (6 core modules, 8 Lean files, 13,049 lines, 385 public theorems, 68/68 audited headline theorems strictly in [propext, Classical.choice, Quot.sound], independent leanchecker --fresh exit 0, 16 independent exact-arithmetic Python oracles, live negative sorry tamper rejection, and 0-warning 9-page AMS-LaTeX monograph) establishing: (1) AdditiveCore (Ruzsa triangle/covering, Petridis, Plunnecke-Ruzsa, unconditional quantitative BSG on finite abelian groups); (2) GowersComplete (all-s Gowers-Cauchy-Schwarz, all-k Generalized von Neumann, all-s degree-(s-1) polynomial-phase invariance, unconditional F_2^n U^2 inverse); (3) M01RothAndBarriers (exact Z[omega] Fourier analysis on F_3^n, unconditional Meshulam-Roth r_3(F_3^n) <= 2*3^n/n, Lewis scalar cost & exact 83/308 < 27/100 obstruction); (4) M03M04Deep (quadratic Gauss sum ||S(M)||^2 = 3^n |ker(M)|, pure-kernel exact r_4^proper((Z/6Z)^2) = 17, universal composite-torsion coset density cap, all-d/all-p diagonal tensor arank < prank, s-step nil-Bohr safe-interior vanishing); (5) B06RankinAllK (unconditional all-level m >= 1 Rankin nested-sphere (2^m+1)-AP-free theorem via discrete Leibniz, exact Newton interpolation, sum-of-squares degree doubling, carry-free base-B lifting, exact sphere pigeonhole, and 1/ceil(log_2 k) exponent lock); and (6) SingularitiesS1toS5 (all-d corners->AP + Chandra-Furst-Lipton NOF equivalence + pure-kernel exact c_2(Z/2..5Z) = {2,6,8,12} & c_3(Z/3Z) = 18; F_2^n PFR vs integer |A+A| >= 2|A|-1; all-degree PET Delta_h^d P = d! a_d h^d + unconditional infinite prime theorem p == 3 (mod 4) => r_sq(Z/pZ) = 1 + exact r_sq(Z/pZ) = {2,1,1,3} for p in {5,7,11,13}; U^2-vs-U^3 separation; cleared-integer dyadic reciprocal convergence). AI-assisted independent research; not externally peer reviewed.",
+  "keywords": [
+    "Erdős Problem #142",
+    "progression-free sets",
+    "additive combinatorics",
+    "Lean 4",
+    "formal verification",
+    "0thernes 0TH-2026-068"
+  ],
+  "notes": "Master Research Archive ID: 0TH-2026-068 (https://github.com/0thernes/0thernes-research-archive). Independent research preprint; not externally peer reviewed; AI-assisted under human direction.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/erdos-142-battlespace-campaign-v58/releases/tag/v1.0.0",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://archive.softwareheritage.org/swh:1:rev:0f76ebce623d68af118dd46e81b27072674807cb",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}
